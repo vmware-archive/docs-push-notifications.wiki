@@ -1,5 +1,7 @@
 ## Installing Push Docs
 
+Official instructions for tile partners can be found here as well: [Pivotal Cloud Foundry Partners Template] (https://github.com/pivotal-cf/docs-partners-template#zero-to-bookbinder)
+
 Clone the repos into the same working directory:
 
 - [PCF Services Docs](https://github.com/pivotal-cf/docs-book-pcfservices)
