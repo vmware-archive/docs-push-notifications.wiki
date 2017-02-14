@@ -42,5 +42,5 @@ A few notes:
 3. Run `bundle exec bookbinder generate docs-book-pcfservices` ?
 4. Then run `bookbinder bind local`
 	5. You're now ready to run the docs locally. You have two options:
-	1. Go into the `final_app` folder, do a `bundle install` and execute `backup`
+	1. Go into the `final_app` folder, do a `bundle install` and execute `rackup`
 	2. Stay in the same folder and run `bundle exec bookbinder watch`
